@@ -14,7 +14,7 @@ This is a fictional, realistic example brief for demonstrating the prompt. Treat
 - Hair coloring
 - Hair treatments
 - Manicure and pedicure
-- Makeup for events
+- Event makeup
 
 ## Verified differentiators
 - A welcoming, comfortable salon experience
