@@ -1,6 +1,6 @@
 # GlowUp Salon — Sample Business Brief
 
-This is a fictional, realistic example brief for demonstrating the prompt. Treat the details below as the complete approved source of copy.
+This is the fictional business brief used for Test 1 in the prompt run documented in [prompt_testing.md](../documentation/prompt_testing.md). The business and all details are fictional. Treat the supplied details below as the approved source for the paired copy.
 
 ## Business profile
 - **Business name:** GlowUp Salon
@@ -18,14 +18,14 @@ This is a fictional, realistic example brief for demonstrating the prompt. Treat
 
 ## Verified differentiators
 - A welcoming, comfortable salon experience
-- Consultations to understand each client's preferences
+- Consultations to understand each client’s preferences
 - A range of hair and beauty services in one place
 
 ## Website goal
 Encourage prospective clients to ask about services and book an appointment.
 
 ## Requested copy
-Hero section, value proposition, About, Services, Benefits, calls to action, Contact section, SEO title, and meta description.
+Hero, value proposition, About, Services, Benefits, calls to action, Contact, SEO title, and meta description.
 
 ## Contact information
 No street address, phone number, email address, opening hours, or booking URL is supplied. Do not invent these; use clearly marked placeholders in the Contact section.
